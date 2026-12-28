@@ -86,9 +86,20 @@ Please use words you wrote, or words you wrote with your AI.
 
 Lyrics, titles and styles you send are stored in your SingTheLyrics account. See the [privacy policy](https://singthelyrics.com/privacy). To disconnect an app, open [Security in your settings](https://singthelyrics.com/settings/security) and press Disconnect. It loses access right away.
 
+## Other places to use SingTheLyrics
+
+- **Web studio:** [singthelyrics.com](https://singthelyrics.com) — first two songs free with no account or card needed
+- **Browser try-out (Hugging Face Space):** [huggingface.co/spaces/SingTheLyrics/lyrics-to-song](https://huggingface.co/spaces/SingTheLyrics/lyrics-to-song)
+- **Browser tool (itch.io):** [singthelyrics.itch.io/lyrics-to-song](https://singthelyrics.itch.io/lyrics-to-song) ([creator profile](https://itch.io/profile/singthelyrics))
+- **Telegram bot:** [@SingTheLyricsBot](https://t.me/SingTheLyricsBot)
+- **Poe lyric-drafting bot:** [poe.com/SingTheLyrics](https://poe.com/SingTheLyrics)
+- **Free songwriting notebook (Notion):** [Songwriting & Lyrics Notebook](https://pyrite-anchovy-cb1.notion.site/Songwriting-Lyrics-Notebook-4434b44f123180ec8848e50f7b26cc11)
+- **Creator pages:** [Ko-fi](https://ko-fi.com/singthelyrics) · [Gumroad](https://singthelyrics.gumroad.com)
+
 ## Links
 
-- [Setup page](https://singthelyrics.com/mcp)
+- [Website](https://singthelyrics.com)
+- [MCP setup page](https://singthelyrics.com/mcp)
 - Support: support@singthelyrics.com
 
 ## License

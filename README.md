@@ -69,7 +69,7 @@ It can't delete songs, buy anything, change your account or use the voices you s
 
 ## Cost
 
-Songs made here use the songs on your SingTheLyrics account. Your first two are free to play in full and share. After that a pack is $4.90 for 20 songs, and plans start at $9.90 a month for 100 songs. MP3 downloads come with any pack or plan. A song that doesn't get sung isn't counted. See [pricing](https://singthelyrics.com/pricing).
+Songs made here use the songs on your SingTheLyrics account. Your first two are free to play in full and share. After that a pack is $4.90 for 10 songs, and plans start at $9.90 a month for 100 songs. MP3 downloads come with any pack or plan. A song that doesn't get sung isn't counted. See [pricing](https://singthelyrics.com/pricing).
 
 ## Limits
 

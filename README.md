@@ -97,6 +97,7 @@ Lyrics, titles and styles you send are stored in your SingTheLyrics account. See
 - **Poe lyric-drafting bot:** [poe.com/SingTheLyrics](https://poe.com/SingTheLyrics)
 - **Free songwriting notebook (Notion):** [Songwriting & Lyrics Notebook](https://pyrite-anchovy-cb1.notion.site/Songwriting-Lyrics-Notebook-4434b44f123180ec8848e50f7b26cc11)
 - **Free lyric sheet & cover kit (Figma Community):** [Songwriting Lyric Sheet & Cover Kit](https://www.figma.com/community/file/1720073203648057630/songwriting-lyric-sheet-cover-kit) ([creator profile](https://www.figma.com/@singthelyrics))
+- **Free songwriting board (Miroverse):** [Songwriting & Lyrics Structure Board](https://miro.com/templates/songwriting-lyrics-structure-board/) ([creator profile](https://miro.com/templates/profile/singthelyrics/))
 - **Creator pages:** [Ko-fi](https://ko-fi.com/singthelyrics) · [Gumroad](https://singthelyrics.gumroad.com)
 
 ## Links

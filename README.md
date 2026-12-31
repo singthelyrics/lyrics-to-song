@@ -89,7 +89,7 @@ Lyrics, titles and styles you send are stored in your SingTheLyrics account. See
 ## Other places to use SingTheLyrics
 
 - **Web studio:** [singthelyrics.com](https://singthelyrics.com) — first two songs free with no account or card needed
-- **Browser extension (Microsoft Edge):** [SingTheLyrics: Lyrics to Song Generator](https://microsoftedge.microsoft.com/addons/detail/ngakmlpalmbfhdogokhmlhibbclkndba)
+- **Browser extensions:** [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ngakmlpalmbfhdogokhmlhibbclkndba) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/singthelyrics-lyrics-to-song/)
 - **Windows app (Microsoft Store):** [SingTheLyrics on Microsoft Store](https://apps.microsoft.com/detail/9P88K667F32R)
 - **Browser try-out (Hugging Face Space):** [huggingface.co/spaces/SingTheLyrics/lyrics-to-song](https://huggingface.co/spaces/SingTheLyrics/lyrics-to-song)
 - **Browser tool (itch.io):** [singthelyrics.itch.io/lyrics-to-song](https://singthelyrics.itch.io/lyrics-to-song) ([creator profile](https://itch.io/profile/singthelyrics))
